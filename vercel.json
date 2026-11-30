@@ -16,7 +16,7 @@
     },
     "api": {
       "root": "api",
-      "framework": "fastapi",
+      "runtime": "python",
       "entrypoint": "main:app"
     }
   },
