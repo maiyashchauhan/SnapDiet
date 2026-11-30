@@ -59,3 +59,4 @@ Thumbs.db
 # Local database (optional, keep if not tracked)
 # snapdiet.db
 
+.vercel
