@@ -29,6 +29,20 @@
       }
     },
     {
+      "source": "/docs",
+      "destination": {
+        "service": "api",
+        "path": "/docs"
+      }
+    },
+    {
+      "source": "/openapi.json",
+      "destination": {
+        "service": "api",
+        "path": "/openapi.json"
+      }
+    },
+    {
       "source": "/api/docs",
       "destination": {
         "service": "api",
